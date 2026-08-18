@@ -1,0 +1,188 @@
+:root {
+  --blue: #3B68FC;
+  --text-dark: #20232B;
+  --text-label: #262B33;
+  --muted: #98A2B3;
+  --input-bg: #F5F7FA;
+  --input-border: #E4E7ED;
+  --card-border: #E5E7EB;
+}
+
+* { 
+  box-sizing: border-box; 
+  margin: 0; 
+  padding: 0; 
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background-color: #EEF1F6;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.card {
+  background-color: #FFFFFF;
+  border: 1.5px var(--card-border) solid;
+  padding: 24px;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h4 {
+  margin-bottom: 20px;
+}
+
+.card-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  font-size: 10px;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+
+.card-btn {
+  background-color: var(--input-bg);
+  border: 1px var(--input-border) solid;
+  padding: 5px 5px 3px 5px;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 4px;
+  color: var(--text-dark);
+  caret-color: transparent;
+}
+
+
+
+/* DEFAULT CLASS */
+
+.default-inputs {
+  display: grid;
+  gap: 14px;
+  width: 100%;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.length-class, .width-class, .sqrft-class, .gallon-paint-class {
+  display: flex;
+  flex-direction: column;
+}
+
+.gallon-paint-class input {
+  color: var(--blue);
+}
+
+/* END OF DEFAULT CLASS */
+
+
+
+
+label {
+  margin-bottom: 8px;
+  color: var(--text-label);
+}
+
+input {
+  background-color: var(--input-bg);
+  border: 1px var(--input-border) solid;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 20px;
+  caret-color: var(--blue);
+  outline: none;
+}
+
+input:focus {
+  border: 2px var(--blue) solid;
+  outline: 3px var(--input-border) solid;
+}
+
+button {
+  margin-top: 30px;
+  background-color: white;
+  color: var(--text-dark);
+  border: 1.4px var(--input-border) solid;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--input-bg);
+}
+
+button:active {
+  background-color: var(--input-border);
+}
+
+.btn-icon {
+  color: var(--muted);
+  transition: color 0.15s ease;
+}
+
+.card-btn:hover {
+  border: 2px var(--blue) double;
+}
+
+.card-btn:hover .btn-icon{
+  color: var(--blue);
+}
+
+
+/* L SHAPED CLASS */
+
+.l-shaped-inputs {
+  display: grid;
+  gap: 14px;
+  width: 100%;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.length1-class, .width1-class, .length2-class, .width2-class {
+  display: flex;
+  flex-direction: column;
+}
+
+/* END OF L SHAPED CLASS */
+
+
+
+/* START OF ROUND ROOM */
+
+.round-room-inputs {
+  display: grid;
+  gap: 14px;
+  width: 100%;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.radius-class, .diameter-class, .sqrfoot-class {
+  display: flex;
+  flex-direction: column;
+}
+
+/* END OF ROUND ROOM */
+
+
+
+/* TOGGLE */
+.panel-wrap {
+  position: relative;
+}
+.panel {
+  display: none;
+}
+.panel.active {
+  display: block;
+}
+/* TOGGLE */

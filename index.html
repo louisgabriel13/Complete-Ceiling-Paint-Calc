@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Home</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <main>
+      
+      <div class="card">
+        <h4>Ceiling Paint Calculator</h4>
+        
+        <div class="card-btns">
+          <div class="card-btn" data-target="panel1">
+            <svg class="btn-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 10V5H10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+              <path d="M27 22V27H22" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+              <rect x="9" y="9" width="14" height="14" rx="1.5" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+            <span>Default</span>
+          </div>
+          <div class="card-btn" data-target="panel2">
+            <svg class="btn-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 10V5H10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+              <path d="M27 22V27H22" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+              <path d="M9 9H18V16H23V23H9V9Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            </svg>
+            <span>L-shaped room</span>
+          </div>
+          <div class="card-btn" data-target="panel3">
+            <svg class="btn-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 10V5H10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+              <path d="M27 22V27H22" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+              <circle cx="16" cy="16" r="7" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+            <span>Round room</span>
+          </div>
+        </div>
+
+        <div class="panel-wrap">
+
+          <div class="panel active" id="panel1">
+            <div class="default-inputs">
+              <div class="length-class">
+                <label for="length">Length (ft)</label>
+                <input type="number" id="length-input" name="length">
+              </div>
+              <div class="width-class">
+                <label for="width">Width (ft)</label>
+                <input type="number" id="width-input" name="width">
+              </div>
+              <div class="sqrft-class">
+                <label for="sqrmt">Area (A)</label>
+                <input type="number" id="sqrft-input" name="sqrft">
+              </div>
+              <div class="gallon-paint-class">
+                <label for="paint">Gallons of Paint</label>
+                <input type="number" id="gallon-paint-input" name="paint" value="0">
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" id="panel2">
+            <div class="l-shaped-inputs">
+              <div class="length1-class">
+                <label for="length1">Length of the First Rect (ft)</label>
+                <input type="number" id="length1-input" name="length1">
+              </div>
+              <div class="width1-class">
+                <label for="width1">Width of the First Rect (ft)</label>
+                <input type="number" id="width1-input" name="width1">
+              </div>
+              <div class="length2-class">
+                <label for="length2">Length of the Second Rect (ft)</label>
+                <input type="number" id="length2-input" name="length2">
+              </div>
+              <div class="width2-class">
+                <label for="width2">Width of the Second Rect (ft)</label>
+                <input type="number" id="width2-input" name="width2">
+              </div>
+              <div class="gallon-paint-class">
+                <label for="paint2">Gallons of Paint</label>
+                <input type="number" id="gallon-paint-input2" name="paint2" value="0">
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" id="panel3">
+            <div class="round-room-inputs">
+              <div class="radius-class">
+                <label for="radius">Radius (r)</label>
+                <input type="number" id="radius-input" name="radius">
+              </div>
+              <div class="diameter-class">
+                <label for="diameter">Diameter (d)</label>
+                <input type="number" id="diameter-input" name="diameter">
+              </div>
+              <div class="sqrfoot-class">
+                <label for="sqrfoot">Area (A)</label>
+                <input type="number" id="sqrfoot-input2" name="sqrfoot">
+              </div>
+              <div class="gallon-paint-class">
+                <label for="paint">Gallons of Paint</label>
+                <input type="number" id="gallon-paint-input3" name="paint" value="0">
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <button>Reload Calculator</button>
+
+      </div>
+
+    </main>
+  </body>
+
+</html>
