@@ -120,7 +120,7 @@ function roundShapedComputation(e) {
     radius.value = DIAMETER ? formatNumber(RADIUS) : '';
   }
 
-  const AREA3 = (e && e.target.id === 'sqrft-input2') 
+  const AREA3 = (e && e.target.id === 'sqrfoot-input2') 
   ? parseFloat(meterArea2.value) || 0
   : (π * RADIUS**2);
 
